@@ -421,6 +421,7 @@ IceStaircaseSkip                                : false
 MirrorClip                                      : false
 BombettePuzzleSkip                              : false
 KooperPuzzleSkip                                : false
+KooperPuzzleSkipWatt                            : false
 
 BowlessBowsersCastleBasement                    : false
 WattlessDarkBasement                            : false

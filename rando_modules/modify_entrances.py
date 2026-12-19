@@ -501,6 +501,7 @@ from maps.graph_edges.glitched_logic.pra_bombette_puzzle_skip import (
 )
 from maps.graph_edges.glitched_logic.pra_kooper_puzzle_skip import (
     edges_pra_add_kooper_puzzle_skip,
+    edges_pra_add_kooper_puzzle_skip_watt,
 )
 
 # Glitched Logic - Bowser's Castle
@@ -1335,6 +1336,8 @@ def get_glitched_logic(
         all_new_edges.extend(edges_pra_add_bombette_puzzle_skip)
     if glitch_settings.kooper_puzzle_skip:
         all_new_edges.extend(edges_pra_add_kooper_puzzle_skip)
+    if glitch_settings.kooper_puzzle_skip_watt:
+        all_new_edges.extend(edges_pra_add_kooper_puzzle_skip_watt)
 
     # Bowser's Castle
     if bowsers_castle_mode == BowserCastleMode.VANILLA:

@@ -1,8 +1,15 @@
 # Changelog
 
+## next version
+
+### Tricks & Glitches
+
+* New options
+  * `Kooper Puzzle Skip w/ Watt` (Crystal Palace)
+
 ## 0.32.0 (beta)
 
-### Feature Changes
+### Feature Changes (0.32.0)
 
 * New `Progressive Partners` option
   * Turns all partner and partner upgrade items into progressive partner items. The first of each kind of progressive partner item you find unlocks that partner itself, then the other two items give their upgrades.
@@ -43,7 +50,7 @@
     * `Consumables + Badges + Key Items`
   * Now takes `Add Unused Badge Duplicates`, `Add Beta Items`, and `Progressive Badges` into account, and thus items that are introduced by those settings can randomly be chosen as starting items.
 
-### Logic changes
+### Logic changes (0.32.0)
 
 * Tubba's Castle
   * Fix reaching the boarded up shortcut without the means to break the board already assuming the shortcut was now open.
@@ -51,7 +58,7 @@
   * Fix `Lava Channel 3 - On Island 1` location assuming it was reachable without Boots while the lava is still active. This is a fix solely in preparation for entrance rando, as getting here in the first place in a vanilla world layout is not logically possible without Boots.
   * Fix `Lava Channel 3 - Lava Door Center` exit not being logically reachable from `Lava Channel 3 - Door Right` with only `Lakilester` and a way onto the ledge.
 
-### Tricks & Glitches
+### Tricks & Glitches (0.32.0)
 
 * New options
   * `Jumpless Blocks with Parakarry` (global)
@@ -66,7 +73,7 @@
   * `Ice Staircase Skip` (chapter 7)
     * Huge thanks to `OfficialVladimirLenin` for providing the JP version collision changes required for adding this trick to the US version!
 
-### Bug Fixes
+### Bug Fixes (0.32.0)
 
 * Koopa Region
   * Fix console-exclusive crash when handing in `KooperShell`: If entering and quickly leaving Kooper's House, and then handing in `KooperShell`, it could happen that the current partner could get stuck inside the house. This would then cause a crash during the partner swap to Kooper.
@@ -79,7 +86,7 @@
 * Card LZS softlocks
   * In vanilla, performing the Card LZS glitch can skip the post-chapterboss cutscenes. However, in the randomizer this leads to a state where the chapters do not count as beaten, but the star spirit cards vanish permanently, making the seed unbeatable if this game state is saved. Now performing the Card LZS glitch instead leads to the card just respawning for Mario to touch again.
 
-### Additional Technical Changelog
+### Additional Technical Changelog (0.32.0)
 
 * Changed item IDs due to the new Star Spirit items
   * New `ProgressiveGoombario` items on IDs 0x262 to 0x264
